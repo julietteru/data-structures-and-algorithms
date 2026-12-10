@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+
+commit_msg_file="$1"
+commit_msg=$(head -n 1 "$commit_msg_file")
+
+pattern='^(feat|fix|docs|test|refactor|perf|build|ci|chore|revert)(\([^()]+\))?!?: [^[:space:]].*$'
+
+if ! [[ "$commit_msg" =~ $pattern ]]; then
+    echo ""
+    echo "ERROR: Invalid commit message."
+    echo ""
+    echo "Expected format:"
+    echo "  <type>(<scope>): <description>"
+    echo ""
+    echo "Examples:"
+    echo "  feat(python): implement merge sort"
+    echo "  fix(cpp): handle empty arrays"
+    echo "  docs(readme): update project overview"
+    echo "  chore: configure git hooks"
+    echo ""
+    exit 1
+fi
