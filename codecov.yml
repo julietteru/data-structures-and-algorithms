@@ -1,0 +1,17 @@
+flags:
+  go:
+    paths:
+      - go/
+    carryforward: true
+  python:
+    paths:
+      - python/
+    carryforward: true
+  cpp:
+    paths:
+      - c++/
+    carryforward: true
+  csharp:
+    paths:
+      - c-sharp/
+    carryforward: true
