@@ -10,6 +10,7 @@ dev = [
     "pytest",
     "hypothesis",
     "ruff",
+    "pytest-cov"
 ]
 
 [tool.pytest.ini_options]
@@ -32,4 +33,4 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["algorithms*", "datastructures*", "patterns*", "problems*"]
+include = ["algorithms*", "data-structures*", "patterns*", "problems*"]
