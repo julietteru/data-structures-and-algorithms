@@ -1,0 +1,27 @@
+<Solution>
+  <Folder Name="/algorithms/">
+    <Project Path="algorithms/AlgDst.Algorithms.csproj" />
+  </Folder>
+  <Folder Name="/data-structures/">
+    <Project Path="data-structures/AlgDst.DataStructures.csproj" />
+  </Folder>
+  <Folder Name="/patterns/">
+    <Project Path="patterns/AlgDst.Patterns.csproj" />
+  </Folder>
+  <Folder Name="/problems/">
+    <Project Path="problems/AlgDst.Problems.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/algorithms/">
+    <Project Path="tests/algorithms/AlgDst.Algorithms.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/data-structures/">
+    <Project Path="tests/data-structures/AlgDst.DataStructures.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/patterns/">
+    <Project Path="tests/patterns/AlgDst.Patterns.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tests/problems/">
+    <Project Path="tests/problems/AlgDst.Problems.Tests.csproj" />
+  </Folder>
+</Solution>
