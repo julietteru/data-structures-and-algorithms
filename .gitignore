@@ -60,6 +60,12 @@ dist/
 build/
 *.whl
 
+# Python coverage
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
 # ==========================================
 # C++
 # ==========================================
