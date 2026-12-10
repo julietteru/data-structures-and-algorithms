@@ -63,9 +63,11 @@ jobs:
 
       - name: Upload coverage report
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: actions/upload-artifact@v4
+        uses: codecov/codecov-action@v7
         with:
+          token: ${{ secrets.CODECOV }}
           name: python-coverage
-          path: python/coverage.xml
-          retention-days: 30
+          files: python/coverage.xml
+          flags: python
+          disable_search: true
 

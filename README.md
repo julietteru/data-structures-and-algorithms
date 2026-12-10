@@ -1,5 +1,15 @@
 # Data Structures and Algorithms
 
+[![Go CI](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/go-ci.yml/badge.svg?branch=main)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/go-ci.yml)
+[![Python CI](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/python-ci.yml/badge.svg?branch=main)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/python-ci.yml)
+[![C++ CI](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/cpp-ci.yml/badge.svg?branch=main)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/cpp-ci.yml)
+[![.NET CI](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/c-sharp-ci.yml/badge.svg?branch=main)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/c-sharp-ci.yml)
+
+[![Go Coverage](https://codecov.io/gh/julietteru/data-structures-and-algorithms/branch/main/graph/badge.svg?flag=go)](https://codecov.io/gh/julietteru/data-structures-and-algorithms)
+[![Python Coverage](https://codecov.io/gh/julietteru/data-structures-and-algorithms/branch/main/graph/badge.svg?flag=python)](https://codecov.io/gh/julietteru/data-structures-and-algorithms)
+[![C++ Coverage](https://codecov.io/gh/julietteru/data-structures-and-algorithms/branch/main/graph/badge.svg?flag=cpp)](https://codecov.io/gh/julietteru/data-structures-and-algorithms)
+[![C# Coverage](https://codecov.io/gh/julietteru/data-structures-and-algorithms/branch/main/graph/badge.svg?flag=csharp)](https://codecov.io/gh/julietteru/data-structures-and-algorithms)
+
 A multi-language learning and engineering project focused on studying, implementing, testing, and comparing data structures, algorithms, problem-solving patterns, and programming challenges.
 
 The goal is to build a comprehensive technical reference while strengthening problem-solving skills and exploring the differences between programming languages and their ecosystems.
