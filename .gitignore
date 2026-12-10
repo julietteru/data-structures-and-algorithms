@@ -1,0 +1,136 @@
+
+# ==========================================
+# Operating System
+# ==========================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# IDEs and Editors
+# ==========================================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Go
+# ==========================================
+
+# Compiled binaries
+*.exe
+*.test
+*.out
+
+# Coverage and profiling
+coverage.out
+coverage.html
+*.prof
+
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ==========================================
+# C++
+# ==========================================
+
+# CMake generated files
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Build directories
+/build/
+/out/
+
+# Compiled objects and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# ==========================================
+# C#
+# ==========================================
+
+# Build outputs
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# ==========================================
+# Testing and Coverage
+# ==========================================
+
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# ==========================================
+# Temporary files and logs
+# ==========================================
+
+*.log
+*.tmp
+*.temp
+*.bak
+
+# ==========================================
+# Environment and Secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
