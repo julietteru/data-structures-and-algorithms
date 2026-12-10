@@ -1,9 +1,9 @@
 # Data Structures and Algorithms
 
-[![Go CI](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/go-ci.yml/badge.svg?branch=main)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/go-ci.yml)
-[![Python CI](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/python-ci.yml/badge.svg?branch=main)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/python-ci.yml)
-[![C++ CI](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/cpp-ci.yml/badge.svg?branch=main)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/cpp-ci.yml)
-[![.NET CI](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/c-sharp-ci.yml/badge.svg?branch=main)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/c-sharp-ci.yml)
+[![Go CI](https://github.com/julietteru/data-structures-and-algorithms/workflows/Go%20CI/badge.svg)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/go-ci.yml)
+[![Python CI](https://github.com/julietteru/data-structures-and-algorithms/workflows/Python%20CI/badge.svg)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/python-ci.yml)
+[![C++ CI](https://github.com/julietteru/data-structures-and-algorithms/workflows/C++%20CI/badge.svg)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/cpp-ci.yml)
+[![.NET CI](https://github.com/julietteru/data-structures-and-algorithms/workflows/.NET%20CI/badge.svg)](https://github.com/julietteru/data-structures-and-algorithms/actions/workflows/c-sharp-ci.yml)
 
 [![Go Coverage](https://codecov.io/gh/julietteru/data-structures-and-algorithms/branch/main/graph/badge.svg?flag=go)](https://codecov.io/gh/julietteru/data-structures-and-algorithms)
 [![Python Coverage](https://codecov.io/gh/julietteru/data-structures-and-algorithms/branch/main/graph/badge.svg?flag=python)](https://codecov.io/gh/julietteru/data-structures-and-algorithms)
