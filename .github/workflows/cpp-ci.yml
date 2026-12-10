@@ -1,0 +1,72 @@
+name: C++ CI
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "c++/**"
+      - ".github/workflows/cpp-ci.yml"
+  
+  pull_request:
+    paths:
+      - "c++/**"
+      - ".github/workflows/cpp-ci.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  cpp_ci:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: c++
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      #required to install gcovr for coverage
+      - name: Set up python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install gcovr
+        run: python -m pip install gcovr
+
+      - name: Configure CMake
+        run: |
+          cmake -S . -B build \
+            -DCMAKE_BUILD_TYPE=Debug \
+            -DCMAKE_CXX_FLAGS="--coverage -O0 -g" \
+            -DCMAKE_EXE_LINKER_FLAGS="--coverage"
+      
+      - name: build
+        run: cmake --build build --parallel
+
+      - name: Run tests
+        run: ctest --test-dir build --output-on-failure
+
+      - name: Generate coverage report
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          gcovr \
+            --root . \
+            --filter '^(algorithms|data-structures|patterns|problems)/' \
+            --xml-pretty \
+            --output coverage.xml \
+            build
+
+      - name: Display coverage summary
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: gcovr --root . --filter '^(algorithms|data-structures|patterns|problems)/' build
+
+      - name: Upload coverage report
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: cpp-coverage
+          path: c++/coverage.xml
+          retention-days: 30

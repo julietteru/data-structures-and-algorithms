@@ -92,6 +92,16 @@ compile_commands.json
 *.dll
 *.exe
 
+# CMake build directories
+c++/build/
+c++/build-coverage/
+
+# C++ coverage files
+*.gcda
+*.gcno
+*.gcov
+coverage.xml
+
 # ==========================================
 # C#
 # ==========================================
