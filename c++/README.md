@@ -109,7 +109,7 @@ ctest --test-dir build --output-on-failure
 Run the test executable directly:
 
 ```bash
-./build/alg-dst_tests
+./build/alg_dst_tests
 ```
 
 List discovered tests:

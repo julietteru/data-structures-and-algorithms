@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.20)
 
-project(alg-dst_cpp
+project(alg_dst_cpp
     VERSION 1.0.0
     LANGUAGES CXX
 )
@@ -23,39 +23,39 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 enable_testing()
 
 # Collect implementation files
-file(GLOB_RECURSE ALG-DST_SOURCES CONFIGURE_DEPENDS
+file(GLOB_RECURSE ALG_DST_SOURCES CONFIGURE_DEPENDS
     "${CMAKE_CURRENT_SOURCE_DIR}/algorithms/*.cpp"
-    "${CMAKE_CURRENT_SOURCE_DIR}/datastructures/*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/data-structures/*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/patterns/*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/problems/*.cpp"
 )
 
-# Create the alg-dst library
-add_library(alg-dst STATIC ${ALG-DST_SOURCES})
+# Create the alg_dst library
+add_library(alg_dst STATIC ${ALG_DST_SOURCES})
 
 # Make project headers accessible
-target_include_directories(alg-dst
+target_include_directories(alg_dst
     PUBLIC
         ${CMAKE_CURRENT_SOURCE_DIR}
 )
 
 
 # Discover test source files
-file(GLOB_RECURSE ALG-DST_TEST_SOURCES CONFIGURE_DEPENDS
+file(GLOB_RECURSE ALG_DST_TEST_SOURCES CONFIGURE_DEPENDS
     "${CMAKE_CURRENT_SOURCE_DIR}/tests/*-tests.cpp"
 )
 
 # Create the test executable
-add_executable(alg-dst_tests ${ALG-DST_TEST_SOURCES})
+add_executable(alg_dst_tests ${ALG_DST_TEST_SOURCES})
 
-# Link alg-dst and GoogleTest
-target_link_libraries(alg-dst_tests
+# Link alg_dst and GoogleTest
+target_link_libraries(alg_dst_tests
     PRIVATE
-        alg-dst
+        alg_dst
         GTest::gtest_main
 )
 
 # Discover and register GoogleTest cases with CTest
 include(GoogleTest)
-gtest_discover_tests(alg-dst_tests)
+gtest_discover_tests(alg_dst_tests)
 
