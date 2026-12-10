@@ -1,0 +1,62 @@
+name: .NET CI
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "c-sharp/**"
+      - ".github/workflows/c-sharp-ci.yml"
+  pull_request:
+    paths:
+      - "c-sharp/**"
+      - ".github/workflows/c-sharp-ci.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  c-sharp-ci:
+    name: .NET CI
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: c-sharp
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: c-sharp/global.json
+
+      - name: Restore dependencies
+        run: dotnet restore
+
+      - name: Build solution
+        run: dotnet build --no-restore
+
+      - name: Run tests
+        run: dotnet test --no-restore --no-build --coverlet
+
+      - name: Install Report Tools
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: dotnet tool install --global dotnet-reportgenerator-globaltool
+
+      - name: Generate Coverage Report
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: reportgenerator -reports:"**/*.cobertura.*.xml" -targetdir:CoverageReport -reporttypes:"JsonSummary"
+
+      - name: Upload coverage report
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: c-sharp-coverage
+          path: c-sharp/CoverageReport/Summary.json
+          retention-days: 30
+
+
+      
